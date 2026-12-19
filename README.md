@@ -34,9 +34,9 @@ Estou seguindo em busca do RHCA Openshift.
 
 ## Projetos em destaque
 
-- **[Sigilo](https://github.com/alexeiev/sigilo)** - Segredos de visualização única
+- **[Sigilo](https://github.com/alexeiev/sigilo)** - Segredos de visualização única\
   [![Downloads do chart Helm](https://img.shields.io/badge/dynamic/json?url=https://ghcr-badge.elias.eu.org/api/alexeiev/sigilo/charts%25252Fsigilo&query=downloadCountRaw&label=GHCR%20downloads&logo=helm&logoColor=white&color=0f1689)](https://github.com/alexeiev/sigilo/pkgs/container/charts%2Fsigilo) [![Pulls do Sigilo no Docker Hub](https://img.shields.io/docker/pulls/ceievfa/sigilo?logo=docker&label=sigilo%20pulls)](https://hub.docker.com/r/ceievfa/sigilo)
-- **[sshControl](https://github.com/alexeiev/sshControl)** — Gerenciador de conexões SSH escrito em Go.
+- **[sshControl](https://github.com/alexeiev/sshControl)** — Gerenciador de conexões SSH escrito em Go.\
   [![Latest Release](https://img.shields.io/github/v/release/alexeiev/sshControl?label=version&color=blue)](https://github.com/alexeiev/sshControl/releases/latest) [![Downloads](https://img.shields.io/github/downloads/alexeiev/sshControl/total?color=orange)](https://github.com/alexeiev/sshControl/releases)
 - **[proxmox_module](https://github.com/alexeiev/proxmox_module)** — Módulo Terraform para provisionar infraestrutura no Proxmox.
 
